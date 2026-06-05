@@ -1,0 +1,6 @@
+{
+  "name": "RetailFlow ERP",
+  "description": "A modern ERP system featuring sales, inventory, and finance modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
